@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Gorditas:wght@400;700&display=swap');
+
+
+:root{
+    --cor_quadrado: #013b86;
+    --cor_quadrado_acerto: #0dd8a8;
+    --cor_quadrado_semi_acerto: #ffdf0b;
+    --cor_fundo: #02295b;
+    --cor_fundo_acerto: #08a27d;
+    --cor_fundo_semi_acerto: #c2a906;
+    --cor_letra: white;
+    --cor_titulo: #ffde59;
+    --cor_titulo_fundo: #ffbd59;
+    --fonte: "Gorditas", serif; 
+
+}
+
+* {
+    margin: 0;
+}
+
+body {
+    background-color: #003172;
+}
+
+.titulo_vocabulo {
+    position: absolute;
+    font-family: var(--fonte);
+    font-size: 80px;
+    color: var(--cor_titulo_fundo);
+    padding-left: 676px;
+    padding-top: 60px;
+}
+
+.titulo_fundo{
+    position: absolute;
+    font-family: var(--fonte);
+    font-size: 80px;
+    color: var(--cor_titulo);
+    padding-left: 670px;
+    padding-top: 60px;
+
+}
