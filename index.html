@@ -1,17 +1,44 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vocábulo</title> 
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vocábulo</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div class="container">
-        <p class="titulo_vocabulo"> V O C Á B U L O</p>
-        <p class="titulo_fundo"> V O C Á B U L O</p>
-    </div>  
+  <div class="container">
+    <h1 class="titulo">VOCÁBULO</h1>
+
+    <div class="contador" id="contador">Tentativa: 0 / 5</div>
+
+    <div class="palavra">
+      <input type="text" maxlength="1" class="letra" id="l1">
+      <input type="text" maxlength="1" class="letra" id="l2">
+      <input type="text" maxlength="1" class="letra" id="l3">
+      <input type="text" maxlength="1" class="letra" id="l4">
+      <input type="text" maxlength="1" class="letra" id="l5">
+    </div>
+
+    <div class="inferior">
+      <div class="tentativas" id="tentativas"></div>
+
+      <div class="tema-exemplo">
+        <div class="tema">
+          <span id="temaTexto">TEMA</span>
+        </div>
+        <div class="exemplo">
+          <span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="mensagem" id="mensagem"></div>
+    <button id="reiniciar" class="botao-reiniciar" style="display: none;">Reiniciar Jogo</button>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
+
+
